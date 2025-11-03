@@ -1,0 +1,2 @@
+# AnaliseSentimentosLanguageStudionoAzureAI
+Desafio Analise Sentimentos Language Studiono Azure AI
